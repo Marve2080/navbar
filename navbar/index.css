@@ -1,0 +1,44 @@
+body {
+  height: 100vh;
+}
+
+.container {
+  box-shadow: 0 0 1px 0;
+  box-shadow: 2px 3px 5px #333030;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+
+ul li {
+  display: inline;
+  padding: 30px;
+  cursor: pointer;
+  margin: 0;
+}
+
+li:hover {
+  text-decoration: underline solid red;
+  box-shadow: 2px 3px 5px #333030;
+  border-radius: 13px;
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 50%;
+    height: 100%;
+    display: block;
+  }
+
+  ul li {
+    display: block;
+    padding: 10px;
+    text-align: center;
+  }
+  li:hover {
+    text-decoration: none;
+  }
+}
